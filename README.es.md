@@ -1,6 +1,6 @@
 # Monitor de obra
 
-[![Monitor de obra](guia/assets/banner-es.jpg)](https://inematds.github.io/monitor-de-obra/guia/es/)
+[![Monitor de obra](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-monitor-de-obra/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ El Monitor de obra es un kit gratuito para quien dirige una obra y no puede vigi
 
 ## 📖 Guía
 
-Guía completa: **https://inematds.github.io/monitor-de-obra/guia/es/**
+Guía completa: **https://linnoff88-dev.github.io/arckhe-monitor-de-obra/guia/es/**
 
 Kit abierto para usar **una cámara fija** en la obra y recibir avisos según reglas de seguridad y control, **sin modelo de IA**: solo OpenCV y reglas sencillas que puedes probar.
 
@@ -78,4 +78,4 @@ guia/      página en PT/EN/ES
 
 Tres perspectivas: **Roadmap** (`OPCOES.md` + paso 9) · **Playbook** ([`PLAYBOOK.md`](PLAYBOOK.md)) · **Kit** (este repositorio).
 
-Proyecto educativo de [INEMA.CLUB](https://inema.club). Licencia MIT.
+Proyecto educativo de [ARCKHÉ AI](https://arckhe). Licencia MIT.

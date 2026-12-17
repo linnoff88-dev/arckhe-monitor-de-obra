@@ -1,6 +1,6 @@
 # Construction Site Monitor
 
-[![Job site monitor](guia/assets/banner-en.jpg)](https://inematds.github.io/monitor-de-obra/guia/en/)
+[![Job site monitor](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-monitor-de-obra/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ The Job Site Monitor is a free kit for people who run a construction site and ca
 
 ## 📖 Guide
 
-Full guide: **https://inematds.github.io/monitor-de-obra/guia/en/**
+Full guide: **https://linnoff88-dev.github.io/arckhe-monitor-de-obra/guia/en/**
 
 An open kit for using **one fixed camera** on a construction site and receiving alerts based on safety and monitoring rules. It runs **without an AI model**, using only OpenCV and simple rules you can test.
 
@@ -78,4 +78,4 @@ guia/      guide page in PT/EN/ES
 
 **Roadmap** (`OPCOES.md` and step 9) · **Playbook** ([`PLAYBOOK.md`](PLAYBOOK.md)) · **Kit** (this repository).
 
-An educational project by [INEMA.CLUB](https://inema.club). MIT License.
+An educational project by [ARCKHÉ AI](https://arckhe). MIT License.
